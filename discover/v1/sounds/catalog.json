@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "updatedAt": "2025-09-26T18:00:00Z",
+  "type": "sounds",
+  "tracks": [
+    {
+      "id": "s1",
+      "name": "Rain Light",
+      "description": "Light rain",
+      "imagePath": "discover/v1/sounds/images/rain-light.jpg",
+      "audioPath": "discover/v1/sounds/audio/rain-light.mp3",
+      "tags": []
+    },
+    {
+      "id": "s2",
+      "name": "Rain Medium",
+      "description": "Rain on the window",
+      "imagePath": "discover/v1/sounds/images/rain-medium.jpg",
+      "audioPath": "discover/v1/sounds/audio/rain-medium.mp3",
+      "tags": []
+    },
+    {
+      "id": "s3",
+      "name": "Rain Heavy",
+      "description": "Heavy rain",
+      "imagePath": "discover/v1/sounds/images/rain-heavy.jpg",
+      "audioPath": "discover/v1/sounds/audio/rain-heavy.mp3",
+      "tags": []
+    },
+    {
+      "id": "s4",
+      "name": "Fireplace",
+      "description": "Crackling fire",
+      "imagePath": "discover/v1/sounds/images/fireplace.jpg",
+      "audioPath": "discover/v1/sounds/audio/fireplace.mp3",
+      "tags": []
+    },
+    {
+      "id": "s5",
+      "name": "Ocean Waves",
+      "description": "Ocean waves",
+      "imagePath": "discover/v1/sounds/images/ocean-waves.jpg",
+      "audioPath": "discover/v1/sounds/audio/ocean-waves.mp3",
+      "tags": []
+    },
+    {
+      "id": "s6",
+      "name": "Water Drops",
+      "description": "Water Drops",
+      "imagePath": "discover/v1/sounds/images/water-drops.jpg",
+      "audioPath": "discover/v1/sounds/audio/water-drops.mp3",
+      "tags": []
+    },
+    {
+      "id": "s7",
+      "name": "Wind Soft",
+      "description": "Gentle breeze",
+      "imagePath": "discover/v1/sounds/images/wind-soft.jpg",
+      "audioPath": "discover/v1/sounds/audio/wind-soft.mp3",
+      "tags": []
+    },
+    {
+      "id": "s8",
+      "name": "Wind Trees",
+      "description": "Wind in the trees",
+      "imagePath": "discover/v1/sounds/images/wind-trees.jpg",
+      "audioPath": "discover/v1/sounds/audio/wind-trees.mp3",
+      "tags": []
+    },
+    {
+      "id": "s9",
+      "name": "Night Crickets",
+      "description": "Quiet night crickets",
+      "imagePath": "discover/v1/sounds/images/night-crickets.jpg",
+      "audioPath": "discover/v1/sounds/audio/night-crickets.mp3",
+      "tags": []
+    },
+    {
+      "id": "s10",
+      "name": "Cafe Ambience",
+      "description": "Quiet cafe ambience",
+      "imagePath": "discover/v1/sounds/images/cafe-ambience.jpg",
+      "audioPath": "discover/v1/sounds/audio/cafe-ambience.mp3",
+      "tags": []
+    },
+    {
+      "id": "s11",
+      "name": "Birdsong",
+      "description":"Morning birds singing",
+      "imagePath": "discover/v1/sounds/images/birdsong.jpg",
+      "audioPath": "discover/v1/sounds/audio/birdsong.mp3",
+      "tags": []
+    },
+    {
+      "id": "s12",
+      "name": "Wind Chimes",
+      "description": "Soft wind chimes",
+      "imagePath": "discover/v1/sounds/images/wind-chimes.jpg",
+      "audioPath": "discover/v1/sounds/audio/wind-chimes.mp3",
+      "tags": []
+    }
+  ]
+}

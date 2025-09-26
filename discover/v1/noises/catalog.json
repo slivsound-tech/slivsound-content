@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "updatedAt": "2025-09-26T18:00:00Z",
+  "type": "noises",
+  "tracks": [
+    {
+      "id": "n1",
+      "name": "White Noise",
+      "description": "Masks external sounds",
+      "imagePath": "discover/v1/noises/images/white-noise.jpg",
+      "audioPath": "discover/v1/noises/audio/white-noise.mp3",
+      "tags": []
+    },
+    {
+      "id": "n2",
+      "name": "Pink Noise",
+      "description": "Softer, pleasant for sleep",
+      "imagePath": "discover/v1/noises/images/pink-noise.jpg",
+      "audioPath": "discover/v1/noises/audio/pink-noise.mp3",
+      "tags": []
+    },
+    {
+      "id": "n3",
+      "name": "Brown Noise",
+      "description": "Deep low-frequency noise",
+      "imagePath": "discover/v1/noises/images/brown-noise.jpg",
+      "audioPath": "discover/v1/noises/audio/brown-noise.mp3",
+      "tags": []
+    }
+  ]
+}
