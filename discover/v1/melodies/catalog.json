@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "updatedAt": "2025-09-26T18:00:00Z",
+  "type": "melodies",
+  "tracks": [
+    {
+      "id": "m1",
+      "name": "Piano Soft",
+      "description": "Soft piano, low dynamics",
+      "imagePath": "/discover/v1/melodies/images/piano-soft.jpg",
+      "audioPath": "/discover/v1/melodies/audio/soft-piano.mp3",
+      "tags": []
+    },
+    {
+      "id": "m2",
+      "name": "Violin Air",
+      "description": "Long notes, no heavy vibrato",
+      "imagePath": "/discover/v1/melodies/images/violin-air.jpg",
+      "audioPath": "/discover/v1/melodies/audio/violin-air.mp3",
+      "tags": []
+    },
+    {
+      "id": "m3",
+      "name": "Guitar Warm",
+      "description": "Warm acoustic, steady picking",
+      "imagePath": "/discover/v1/melodies/images/guitar-warm.jpg",
+      "audioPath": "/discover/v1/melodies/audio/guitar-warm.mp3",
+      "tags": []
+    },
+    {
+      "id": "m4",
+      "name": "Ambient Pads",
+      "description": "Soft ambient without rhythm",
+      "imagePath": "/discover/v1/melodies/images/ambient-pads.jpg",
+      "audioPath": "/discover/v1/melodies/audio/ambient-pads.mp3",
+      "tags": []
+    },
+    {
+      "id": "m5",
+      "name": "Harp Light",
+      "description": "Gentle rare arpeggios",
+      "imagePath": "/discover/v1/melodies/images/harp-light.jpg",
+      "audioPath": "/discover/v1/melodies/audio/harp-light.mp3",
+      "tags": []
+    },
+    {
+      "id": "m6",
+      "name": "Celesta",
+      "description": "Light crystalline notes, very soft",
+      "imagePath": "/discover/v1/melodies/images/celesta.jpg",
+      "audioPath": "/discover/v1/melodies/audio/celesta.mp3",
+      "tags": []
+    },
+    {
+      "id": "m7",
+      "name": "Saxophone",
+      "description": "Dancing saxophone",
+      "imagePath": "/discover/v1/melodies/images/saxophone.jpg",
+      "audioPath": "/discover/v1/melodies/audio/saxophone.mp3",
+      "tags": []
+    }
+  ]
+}
